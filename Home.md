@@ -1,6 +1,6 @@
 Welcome to the ex250310_second wiki!
 
-[][C언어 주요 문법 정리함]
+[](C언어 주요 문법 정리함)
 
 [클릭하면 다음으로 이동함.](https://www.daum.net)
 
